@@ -1,3 +1,3 @@
 Welcome to the kiosk wiki!
 
-WE the Syntax Bandits 
+We the Syntax Bandits 
